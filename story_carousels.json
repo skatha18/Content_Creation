@@ -1,0 +1,98 @@
+{
+  "brand": "Daily Notes",
+  "style": {
+    "source": "Founder-story pages researched Dec 31, 2026: @simplyougrow and @entrepreneursonig",
+    "background": "black",
+    "text": "white",
+    "highlight": "lime green",
+    "cover": "photo of the founder, company, or product, with the headline over a dark band",
+    "photos": "Use only freely licensed images. Credit the photographer and license in the caption."
+  },
+  "posts": [
+    {
+      "id": "s01_nintendo",
+      "niche": "Founder Stories",
+      "cover_image": "nintendo_hq",
+      "title": "Nintendo started in 1889. It made playing cards.",
+      "highlight": "playing cards",
+      "subtitle": "How a card maker became a gaming giant.",
+      "slides": [
+        {"heading": "1889: Kyoto", "body": "Fusajiro Yamauchi began making hanafuda, Japanese playing cards decorated with flowers. The company kept making cards for decades.", "image": "hanafuda"},
+        {"heading": "1966: A toy from the workshop", "body": "Engineer Gunpei Yokoi built an extending grabber arm for fun. Nintendo sold it as the Ultra Hand, and it became one of the company's early toy hits."},
+        {"heading": "1980: Games in your pocket", "body": "Yokoi's Game & Watch put a single game on a small LCD screen, next to a clock. It sold 43.4 million units.", "image": "game_watch"},
+        {"heading": "1983: The home console", "body": "Nintendo launched its home console in Japan. It reached North America in 1985 as the Nintendo Entertainment System.", "image": "nes"},
+        {"heading": "1989: Game Boy", "body": "A hundred years after the first playing cards, Nintendo released the Game Boy, bundled with Tetris.", "image": "gameboy"}
+      ],
+      "closing": {"heading": "The cards were just the start.", "highlight": "just the start", "body": "Which company should we tell next?"},
+      "caption": "Nintendo's first product was a deck of cards. Nearly a century later, it was selling toys, then games.\n\nSources: Nintendo's official company history and Nintendo UK's history page.\n\nFollow for more stories behind famous companies.\n\n#founderstories #businesshistory #nintendo #companyhistory"
+    },
+    {
+      "id": "s02_fedex",
+      "niche": "Founder Stories",
+      "cover_image": "fred_smith",
+      "title": "The FedEx idea started as a college paper.",
+      "highlight": "college paper",
+      "subtitle": "And the grade was ordinary.",
+      "slides": [
+        {"heading": "1965: Yale", "body": "Undergraduate Frederick Smith wrote a term paper proposing a new way to handle urgent shipments, like medicine and computer parts. FedEx says he received an average grade.", "image": "yale"},
+        {"heading": "The hub idea", "body": "Packages would fly into one central hub, get sorted overnight, and fly out again. Memphis was chosen because it sits near the middle of the country and its airport rarely closes for weather.", "image": "fedex_plane"},
+        {"heading": "1971: The company", "body": "Smith founded Federal Express Corporation in Little Rock, Arkansas."},
+        {"heading": "April 17, 1973: Opening night", "body": "389 employees and 14 small jets delivered 186 packages to 25 U.S. cities overnight.", "image": "fedex_plane"},
+        {"heading": "About that grade", "body": "The popular story says the paper got a C or an F. Snopes found no proof of either. Smith himself said he didn't remember the grade."}
+      ],
+      "closing": {"heading": "An average grade. A lasting idea.", "highlight": "lasting idea", "body": "Send this to someone sitting on an idea."},
+      "caption": "The FedEx story gets retold with a failing grade that nobody can confirm. The real version is still a good one.\n\nSources: FedEx's official history page and Snopes.\n\nFollow for more stories behind famous companies.\n\n#founderstories #businesshistory #fedex #entrepreneurship"
+    },
+    {
+      "id": "s03_airbnb",
+      "niche": "Founder Stories",
+      "cover_image": "chesky",
+      "title": "Airbnb once survived by selling cereal.",
+      "highlight": "selling cereal",
+      "subtitle": "The side hustle that kept the startup alive.",
+      "slides": [
+        {"heading": "2007: Three air mattresses", "body": "Brian Chesky and Joe Gebbia couldn't cover their San Francisco rent. When a design conference filled the city's hotels, they hosted three guests on air mattresses in their apartment.", "image": "chesky"},
+        {"heading": "2008: Running out of money", "body": "The site had very little traffic. According to Wired, each founder had built up about $20,000 in credit card debt."},
+        {"heading": "Obama O's and Cap'n McCain's", "body": "During the 2008 election, they designed two cereal boxes, filled them with cheap cereal, and sealed them by hand with a hot glue gun.", "image": "gebbia"},
+        {"heading": "$40 a box", "body": "They sold the boxes as limited editions. Fast Company reports the stunt brought in $30,000, enough to keep the company going."},
+        {"heading": "2009: Y Combinator", "body": "The startup accelerator accepted them. Wired reports that part of the appeal was simple: anyone who could sell $4 cereal for $40 could sell strangers on sleeping in someone's home."}
+      ],
+      "closing": {"heading": "Keep the main idea alive.", "highlight": "main idea", "body": "Save this for the week a plan stalls."},
+      "caption": "Before Airbnb was Airbnb, it was three air mattresses and a thousand boxes of cereal.\n\nSources: Airbnb's company timeline, Wired, and Fast Company.\n\nFollow for more stories behind famous companies.\n\n#founderstories #startupstories #airbnb #entrepreneurship"
+    },
+    {
+      "id": "s04_netflix",
+      "niche": "Founder Stories",
+      "cover_image": "hastings",
+      "title": "Netflix started by mailing DVDs.",
+      "highlight": "mailing DVDs",
+      "subtitle": "How it changed its business twice.",
+      "slides": [
+        {"heading": "1997: Founded", "body": "Reed Hastings and Marc Randolph started Netflix in Scotts Valley, California.", "image": "hastings"},
+        {"heading": "1998: Rentals by mail", "body": "The website launched with pay-per-rental DVDs sent through the mail. Late fees applied, just like at the video store.", "image": "netflix_envelope"},
+        {"heading": "1999: No late fees", "body": "Netflix switched to a monthly subscription with no late fees. The first version cost $15.99 a month."},
+        {"heading": "2000: The $50 million offer", "body": "Netflix offered to sell itself to Blockbuster for $50 million. Blockbuster declined.", "image": "blockbuster"},
+        {"heading": "2007: Streaming", "body": "Netflix launched streaming for its existing subscribers and began moving away from DVDs. Blockbuster filed for bankruptcy in 2010."}
+      ],
+      "closing": {"heading": "The first version is rarely the last.", "highlight": "rarely the last", "body": "Which business story should we cover next?"},
+      "caption": "Netflix mailed DVDs for years before it streamed anything. The subscription and the streaming service both came later.\n\nSources: Netflix's company timeline and reporting by Variety and Business Insider.\n\nFollow for more stories behind famous companies.\n\n#founderstories #businesshistory #netflix #startups"
+    },
+    {
+      "id": "s05_postit",
+      "niche": "Founder Stories",
+      "cover_image": "art_fry",
+      "title": "The Post-it Note began as a failed glue.",
+      "highlight": "failed glue",
+      "subtitle": "Twelve years from lab accident to store shelf.",
+      "slides": [
+        {"heading": "1968: The wrong glue", "body": "3M scientist Spencer Silver was trying to make a stronger adhesive. He made one that stuck lightly and peeled off cleanly, and nobody knew what it was for."},
+        {"heading": "1974: Choir practice", "body": "His colleague Art Fry sang in a church choir, and his paper bookmarks kept falling out of the hymnal. He remembered Silver's adhesive and made bookmarks that stayed put.", "image": "art_fry"},
+        {"heading": "More than a bookmark", "body": "Fry and his team started writing notes to each other on the sticky paper and realized it could be a new way to leave messages."},
+        {"heading": "1977: A slow start", "body": "3M tested the notes in four cities under the name Press 'n Peel, with mixed results. People didn't get it until they tried it."},
+        {"heading": "1980: Post-it Notes", "body": "After a sampling campaign in Boise, Idaho, where 3M says 90% of people who tried the notes said they'd buy them, Post-it Notes launched across the U.S. on April 6.", "image": "art_fry"}
+      ],
+      "closing": {"heading": "A mistake found its job.", "highlight": "found its job", "body": "Send this to someone who loves a good origin story."},
+      "caption": "The glue behind the Post-it Note sat without a product for years. It took a choir singer and a falling bookmark to find its use.\n\nSources: 3M's Post-it history page and the National Inventors Hall of Fame.\n\nFollow for more stories behind famous companies.\n\n#founderstories #inventions #postit #businesshistory"
+    }
+  ]
+}

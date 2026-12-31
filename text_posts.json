@@ -1,0 +1,567 @@
+{
+  "brand": "Daily Notes",
+  "reel_seconds": 8,
+  "audio": {
+    "audio_id": "6649404295148094",
+    "title": "Lofi Sunset",
+    "artist": "Neko Fuzz"
+  },
+  "posts": [
+    {
+      "id": "01_money_reel",
+      "format": "reel",
+      "niche": "Money",
+      "title": "What your daily spend costs in a year",
+      "highlight": "in a year",
+      "subtitle": "Every day, for 365 days",
+      "layout": "pairs",
+      "items": [
+        [
+          "$2",
+          "$730"
+        ],
+        [
+          "$5",
+          "$1,825"
+        ],
+        [
+          "$8",
+          "$2,920"
+        ],
+        [
+          "$10",
+          "$3,650"
+        ],
+        [
+          "$15",
+          "$5,475"
+        ],
+        [
+          "$20",
+          "$7,300"
+        ],
+        [
+          "$30",
+          "$10,950"
+        ],
+        [
+          "$50",
+          "$18,250"
+        ]
+      ],
+      "footer": "Which row is you?",
+      "caption": "A daily habit feels small because you only ever pay for one day of it.\n\nFind your row. Then ask whether that habit is worth its yearly price. Some are. Keep those on purpose.\n\nSave this for your next budget check.\n\n#moneyhabits #personalfinance #budgeting #savingmoney"
+    },
+    {
+      "id": "02_money_carousel",
+      "format": "carousel",
+      "niche": "Money",
+      "title": "5 money checks for the new year",
+      "highlight": "the new year",
+      "subtitle": "One evening. No spreadsheet needed.",
+      "slides": [
+        {
+          "heading": "Find every subscription",
+          "body": "Scroll through the last three months of statements and list each repeating charge. Cancel anything you had forgotten about."
+        },
+        {
+          "heading": "Write down the yearly bills",
+          "body": "Insurance, renewals, birthdays, holidays. Divide the total by 12 and set that aside each month, so none of them arrives as a surprise."
+        },
+        {
+          "heading": "List what you owe",
+          "body": "Put each balance next to its interest rate. Paying extra on the highest rate first saves you the most interest."
+        },
+        {
+          "heading": "Pick your first cushion",
+          "body": "Choose an amount that would cover one ordinary emergency, like a repair or a surprise bill. Build that before chasing a bigger target."
+        },
+        {
+          "heading": "Automate one transfer",
+          "body": "Schedule a small transfer to savings for the day after payday. Start with an amount you won't be tempted to move back."
+        }
+      ],
+      "closing": {
+        "heading": "Start with one tonight.",
+        "body": "Save this and come back for the other four."
+      },
+      "caption": "A lot of money stress in the new year comes from bills that were already on the calendar.\n\nThese five checks take about an evening. Which one have you been putting off?\n\nSend this to the friend you're doing a money reset with.\n\n#moneyhabits #personalfinance #budgeting #newyeargoals"
+    },
+    {
+      "id": "03_psychology_reel",
+      "format": "reel",
+      "niche": "Psychology",
+      "title": "Your mind does this, and it has a name",
+      "highlight": "has a name",
+      "subtitle": "",
+      "layout": "stacked",
+      "items": [
+        [
+          "Spotlight effect",
+          "Feeling like everyone noticed your mistake"
+        ],
+        [
+          "Sunk cost fallacy",
+          "Finishing a bad movie because you paid"
+        ],
+        [
+          "Hindsight bias",
+          "\"I knew it all along\" after it happened"
+        ],
+        [
+          "IKEA effect",
+          "Loving the wobbly shelf you built yourself"
+        ],
+        [
+          "Negativity bias",
+          "One rude comment outweighs ten kind ones"
+        ],
+        [
+          "Mere exposure effect",
+          "Liking a song more the fifth time you hear it"
+        ]
+      ],
+      "footer": "Which one do you catch yourself doing?",
+      "caption": "Once you have a name for a habit of mind, it gets easier to notice while it's happening.\n\nWhich one sounds most like you?\n\nSave this for later.\n\n#psychology #psychologyfacts #humanbehavior #selfawareness"
+    },
+    {
+      "id": "04_psychology_carousel",
+      "format": "carousel",
+      "niche": "Psychology",
+      "title": "Why you replay conversations at night",
+      "highlight": "at night",
+      "subtitle": "And 4 ways to put one down.",
+      "slides": [
+        {
+          "heading": "Your mind is still looking for an answer",
+          "body": "An awkward or unclear moment can feel unfinished. Going over it again feels like solving it, even when nothing new turns up."
+        },
+        {
+          "heading": "1. Write it down once",
+          "body": "Put what was said on paper, in plain words. On the page, most conversations turn out shorter and duller than they felt in your head."
+        },
+        {
+          "heading": "2. Separate facts from guesses",
+          "body": "\"She replied with one word\" is a fact. \"She's annoyed with me\" is a guess. Write one kinder explanation that fits the same facts."
+        },
+        {
+          "heading": "3. Decide if there's a next step",
+          "body": "If you owe an apology or need to ask something, write the message and when you'll send it. If there's nothing to do, say that out loud."
+        },
+        {
+          "heading": "4. Give your attention a job",
+          "body": "Name a fruit for every letter of the alphabet, or count slow breaths. A dull task leaves less room for the replay."
+        }
+      ],
+      "closing": {
+        "heading": "You can leave it for tomorrow.",
+        "body": "Save this for the next night your mind won't switch off."
+      },
+      "caption": "The conversation ended hours ago. Your mind is still editing it.\n\nThese four small steps can help you set it down. If racing thoughts keep you up most nights, it's worth talking to a doctor or therapist.\n\nSend this to someone who overthinks at 2 a.m.\n\n#psychology #overthinking #mentalwellbeing #selfawareness"
+    },
+    {
+      "id": "05_discipline_reel",
+      "format": "reel",
+      "niche": "Discipline",
+      "title": "Tiny rules that make 2027 easier",
+      "highlight": "2027 easier",
+      "subtitle": "",
+      "layout": "list",
+      "items": [
+        "Charge your phone outside the bedroom",
+        "Lay out tomorrow's clothes tonight",
+        "Do the hardest task before email",
+        "Keep a 10-minute version for bad days",
+        "Never miss the same habit twice",
+        "Put workouts in your calendar",
+        "Read one page before you scroll",
+        "Review your week every Sunday"
+      ],
+      "footer": "Pick one. Start tomorrow.",
+      "caption": "Big resolutions are hard to keep up. Small rules are easier to keep on the days you don't feel like it.\n\nPick one from this list and try it for a week before adding another.\n\nWhich one are you starting with?\n\n#discipline #habits #selfimprovement #2027goals"
+    },
+    {
+      "id": "06_discipline_carousel",
+      "format": "carousel",
+      "niche": "Discipline",
+      "title": "How to keep a habit after motivation fades",
+      "highlight": "motivation fades",
+      "subtitle": "5 ways to plan for the boring weeks.",
+      "slides": [
+        {
+          "heading": "Shrink the minimum",
+          "body": "Set a floor so low you can hit it on your worst day. Two push-ups. One paragraph. Five minutes outside. Do more when you have it in you."
+        },
+        {
+          "heading": "Attach it to something fixed",
+          "body": "\"After I pour my coffee, I stretch for five minutes.\" A clear cue does the remembering for you."
+        },
+        {
+          "heading": "Set it up the night before",
+          "body": "Shoes by the door. Book on the pillow. Guitar out of its case. Every step you remove makes starting easier."
+        },
+        {
+          "heading": "Track showing up",
+          "body": "Put a mark on the calendar each day you do it. Results take months to appear. A row of marks shows up this week."
+        },
+        {
+          "heading": "Plan your comeback",
+          "body": "You will miss days. Decide now what your first day back looks like, and make it an easy one."
+        }
+      ],
+      "closing": {
+        "heading": "Make it easy to return.",
+        "body": "Send this to the person starting a new habit with you."
+      },
+      "caption": "Motivation is great for starting. The habits that last are the ones built for ordinary, tired days.\n\nWhat habit are you taking into 2027?\n\nSave this for the week it gets hard.\n\n#discipline #habits #consistency #selfimprovement"
+    },
+    {
+      "id": "07_money_reel",
+      "format": "reel",
+      "niche": "Money",
+      "title": "How long $10,000 takes to save",
+      "highlight": "$10,000",
+      "subtitle": "Before any interest",
+      "layout": "pairs",
+      "items": [
+        [
+          "$100 a month",
+          "8.3 years"
+        ],
+        [
+          "$200 a month",
+          "4.2 years"
+        ],
+        [
+          "$300 a month",
+          "2.8 years"
+        ],
+        [
+          "$400 a month",
+          "2.1 years"
+        ],
+        [
+          "$500 a month",
+          "1.7 years"
+        ],
+        [
+          "$750 a month",
+          "1.1 years"
+        ],
+        [
+          "$1,000 a month",
+          "10 months"
+        ]
+      ],
+      "footer": "Which pace fits your budget?",
+      "caption": "Pick a monthly amount and the goal turns into a date.\n\nThese figures leave out interest, so any interest you earn gets you there a little sooner.\n\nSave this and choose your pace.\n\n#moneyhabits #personalfinance #budgeting #savingmoney"
+    },
+    {
+      "id": "08_psychology_carousel",
+      "format": "carousel",
+      "niche": "Psychology",
+      "title": "5 signs someone actually listens to you",
+      "highlight": "actually listens",
+      "subtitle": "Think of one person while you read.",
+      "slides": [
+        {
+          "heading": "They ask a second question",
+          "body": "They follow up on what you just said before moving on to their own story."
+        },
+        {
+          "heading": "They remember small details",
+          "body": "Weeks later they ask how the interview went, or whether your sister is feeling better."
+        },
+        {
+          "heading": "They let you finish",
+          "body": "A pause doesn't make them jump in. They wait to see if you have more to say."
+        },
+        {
+          "heading": "They check what you need",
+          "body": "Sometimes you want advice and sometimes you want company. They ask which one it is."
+        },
+        {
+          "heading": "They put the phone down",
+          "body": "Their attention stays with you, even when something buzzes on the table."
+        }
+      ],
+      "closing": {
+        "heading": "Who came to mind?",
+        "body": "Send this to them. They'll be glad to know."
+      },
+      "caption": "Feeling heard is rarer than it should be, and most of it comes down to small habits.\n\nWhich of these do you notice most in the people close to you?\n\n#psychology #psychologyfacts #humanbehavior #selfawareness"
+    },
+    {
+      "id": "09_psychology_reel",
+      "format": "reel",
+      "niche": "Psychology",
+      "title": "More mind habits with a name",
+      "highlight": "with a name",
+      "subtitle": "",
+      "layout": "stacked",
+      "items": [
+        [
+          "Anchoring",
+          "The first price you see shapes the rest"
+        ],
+        [
+          "Confirmation bias",
+          "Noticing only what proves you right"
+        ],
+        [
+          "Halo effect",
+          "One good trait colors everything else"
+        ],
+        [
+          "Endowment effect",
+          "Your stuff feels worth more because it's yours"
+        ],
+        [
+          "Planning fallacy",
+          "Expecting a task to take less time than it will"
+        ],
+        [
+          "Peak-end rule",
+          "Judging a trip by its best and last moments"
+        ]
+      ],
+      "footer": "Which one gets you most often?",
+      "caption": "These shortcuts help your mind decide quickly. Now and then they lead you somewhere odd.\n\nWhich one did you recognize first?\n\nSave this for later.\n\n#psychology #psychologyfacts #humanbehavior #selfawareness"
+    },
+    {
+      "id": "10_discipline_carousel",
+      "format": "carousel",
+      "niche": "Discipline",
+      "title": "A 10-minute reset for a wasted day",
+      "highlight": "wasted day",
+      "subtitle": "You don't have to wait for Monday.",
+      "slides": [
+        {
+          "heading": "Minutes 1-2: Drink some water",
+          "body": "Stand up, fill a glass, and step away from wherever you've been sitting."
+        },
+        {
+          "heading": "Minutes 3-4: Clear one surface",
+          "body": "Your desk, the counter, the bed. One tidy spot is enough to change how the room feels."
+        },
+        {
+          "heading": "Minutes 5-6: Write three lines",
+          "body": "What's bothering you, what still matters today, and the smallest useful thing you can do next."
+        },
+        {
+          "heading": "Minutes 7-10: Do that one thing",
+          "body": "Send the email. Wash the pan. Open the document. Stop when the time is up, or keep going if you want to."
+        }
+      ],
+      "closing": {
+        "heading": "The rest of today still counts.",
+        "body": "Save this for the next afternoon that gets away from you."
+      },
+      "caption": "A slow morning doesn't have to decide the whole day.\n\nTen minutes is short enough to try even when your energy is low. What would your one small thing be today?\n\n#discipline #habits #selfimprovement #consistency"
+    },
+    {
+      "id": "11_discipline_reel",
+      "format": "reel",
+      "niche": "Discipline",
+      "title": "Swap this for that",
+      "highlight": "for that",
+      "subtitle": "",
+      "layout": "stacked",
+      "items": [
+        [
+          "\"I don't have time\"",
+          "Try: \"I'll do ten minutes\""
+        ],
+        [
+          "\"I'll start Monday\"",
+          "Try: \"I'll start after lunch\""
+        ],
+        [
+          "\"I'm just lazy\"",
+          "Try: \"The first step is too big\""
+        ],
+        [
+          "\"I ruined my streak\"",
+          "Try: \"I missed one day\""
+        ],
+        [
+          "\"It has to be perfect\"",
+          "Try: \"It has to be finished\""
+        ],
+        [
+          "\"Someday\"",
+          "Try: \"Thursday at 7\""
+        ]
+      ],
+      "footer": "Which swap do you need?",
+      "caption": "The way you describe a task can make it feel heavier or lighter.\n\nWhich line do you catch yourself saying?\n\nSend this to a friend who keeps waiting for Monday.\n\n#discipline #habits #selfimprovement #consistency"
+    },
+    {
+      "id": "12_money_carousel",
+      "format": "carousel",
+      "niche": "Money",
+      "title": "5 questions before you buy",
+      "highlight": "before you buy",
+      "subtitle": "For anything that wasn't in the plan.",
+      "slides": [
+        {
+          "heading": "How many hours of work is this?",
+          "body": "Divide the price by what you take home per hour. A $120 jacket at $20 an hour costs six hours."
+        },
+        {
+          "heading": "Would I buy it at full price?",
+          "body": "A discount only saves money on something you were going to buy anyway."
+        },
+        {
+          "heading": "What does it cost to own?",
+          "body": "Add the refills, the upkeep, the subscription, and the space it takes up."
+        },
+        {
+          "heading": "Do I already own something close?",
+          "body": "Check the cupboard, the closet, or the drawer. The cheaper version may be at home."
+        },
+        {
+          "heading": "Will I still want it in two days?",
+          "body": "Leave it in the cart for a couple of days. If you still want it and it fits the budget, go ahead."
+        }
+      ],
+      "closing": {
+        "heading": "Spend on purpose.",
+        "body": "Save this and read it next time you're at checkout."
+      },
+      "caption": "You don't need to stop buying things you enjoy. A short pause just helps the money go to the ones you'll actually use.\n\nWhich question would have saved you the most this year?\n\n#moneyhabits #personalfinance #budgeting #savingmoney"
+    },
+    {
+      "id": "13_money_reel",
+      "format": "reel",
+      "niche": "Money",
+      "title": "Quiet habits of people who save",
+      "highlight": "who save",
+      "subtitle": "",
+      "layout": "list",
+      "items": [
+        "They save on payday, before spending",
+        "They know their monthly total",
+        "They keep savings in a separate account",
+        "They wait a day before big purchases",
+        "They check their statements weekly",
+        "They save part of every raise",
+        "They plan for gifts and holidays",
+        "They cook most meals at home"
+      ],
+      "footer": "How many of these do you do?",
+      "caption": "Saving usually looks ordinary from the outside. It's a handful of small habits repeated for a long time.\n\nHow many are already part of your routine?\n\n#moneyhabits #personalfinance #budgeting #savingmoney"
+    },
+    {
+      "id": "14_psychology_carousel",
+      "format": "carousel",
+      "niche": "Psychology",
+      "title": "Why small favors bring people closer",
+      "highlight": "small favors",
+      "subtitle": "And 4 easy ones to try this week.",
+      "slides": [
+        {
+          "heading": "Small help is easy to give and receive",
+          "body": "A big favor can feel like a debt. A small one feels like kindness, and it gives both of you a reason to talk again."
+        },
+        {
+          "heading": "1. Ask for a recommendation",
+          "body": "\"What should I read next?\" tells someone you value their taste."
+        },
+        {
+          "heading": "2. Make a specific offer",
+          "body": "\"I'm going to the store, need anything?\" is easier to accept than \"Let me know if you need help.\""
+        },
+        {
+          "heading": "3. Share something useful",
+          "body": "Send the article, the recipe, or the job post that made you think of them."
+        },
+        {
+          "heading": "4. Say thanks properly",
+          "body": "Tell them what you did with their advice and how it went. People like knowing their help mattered."
+        }
+      ],
+      "closing": {
+        "heading": "Closeness grows in small moments.",
+        "body": "Send this to someone who helped you lately."
+      },
+      "caption": "Friendships are often built from tiny exchanges: a borrowed charger, a book tip, a lift home.\n\nWhat's a small favor someone did for you that you still remember?\n\n#psychology #psychologyfacts #humanbehavior #selfawareness"
+    },
+    {
+      "id": "15_discipline_reel",
+      "format": "reel",
+      "niche": "Discipline",
+      "title": "One hour a day adds up",
+      "highlight": "adds up",
+      "subtitle": "Time spent practicing",
+      "layout": "pairs",
+      "items": [
+        [
+          "1 week",
+          "7 hours"
+        ],
+        [
+          "1 month",
+          "30 hours"
+        ],
+        [
+          "3 months",
+          "90 hours"
+        ],
+        [
+          "6 months",
+          "180 hours"
+        ],
+        [
+          "1 year",
+          "365 hours"
+        ],
+        [
+          "3 years",
+          "1,095 hours"
+        ],
+        [
+          "5 years",
+          "1,825 hours"
+        ]
+      ],
+      "footer": "What would you give that hour to?",
+      "caption": "An hour a day comes to more than nine 40-hour work weeks in a year.\n\nWhat skill would you put that time into?\n\n#discipline #habits #selfimprovement #consistency"
+    },
+    {
+      "id": "16_money_carousel",
+      "format": "carousel",
+      "niche": "Money",
+      "title": "How to split a raise so some of it stays",
+      "highlight": "split a raise",
+      "subtitle": "A simple plan for your next pay increase.",
+      "slides": [
+        {
+          "heading": "Find the real number",
+          "body": "Compare your take-home pay before and after. That's the amount you actually have to work with."
+        },
+        {
+          "heading": "Give half to future you",
+          "body": "Send half of the increase to savings, retirement, or extra debt payments as soon as it starts."
+        },
+        {
+          "heading": "Keep half for now",
+          "body": "Use the other half on things you enjoy. A raise you're allowed to feel is easier to manage well."
+        },
+        {
+          "heading": "Watch the fixed costs",
+          "body": "A pricier apartment or car payment locks the raise in for years. One-off treats leave you more room."
+        },
+        {
+          "heading": "Adjust the split to your life",
+          "body": "If money is tight or debt is expensive, change the ratio. Any share you set aside on purpose helps."
+        }
+      ],
+      "closing": {
+        "heading": "Decide before it arrives.",
+        "body": "Save this for your next review."
+      },
+      "caption": "Raises have a way of disappearing into everyday spending when nobody gives them a job.\n\nHow would you split yours?\n\n#moneyhabits #personalfinance #budgeting #savingmoney"
+    }
+  ]
+}

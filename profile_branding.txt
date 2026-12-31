@@ -1,0 +1,24 @@
+DAILY MULTI-NICHE PAGE — INSTAGRAM PROFILE COPY
+Ready to paste into Instagram → Edit profile
+
+This page posts more than one niche per day.
+If research finds 10 viral niches, the pipeline makes 10 posts that day.
+
+============================================================
+DISPLAY NAME
+============================================================
+Daily Notes | Why, How, and What Happened
+
+============================================================
+BIO
+============================================================
+Short faceless explainers across the day's strongest niches
+One hook, one payoff, one thing to save
+New posts whenever the research says the topic is moving
+
+============================================================
+DAILY RUN
+============================================================
+Preview: python run_daily.py --dry-run
+Publish: python run_daily.py
+Research report: output/research_today.json

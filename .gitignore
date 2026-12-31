@@ -1,0 +1,14 @@
+Config.env
+.env
+node_modules/
+__pycache__/
+.venv/
+*.pyc
+output/
+pattern_log.json
+history_log.json
+post_log.json
+research_log.json
+
+
+

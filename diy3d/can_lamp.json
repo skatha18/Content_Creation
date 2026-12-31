@@ -1,0 +1,13 @@
+{
+  "fps": 24,
+  "title": "Turn a soup can into a star lamp",
+  "beats": [
+    {"id": "hook", "say": "Don't toss that soup can. It's about to fill your room with stars.", "hold": 0.3},
+    {"id": "peel", "say": "Peel off the label.", "hold": 0.7},
+    {"id": "freeze", "say": "Fill it with water and freeze it solid, so the metal won't dent.", "hold": 0.4},
+    {"id": "punch", "say": "Now tap in dozens of tiny holes with a nail and a hammer.", "hold": 1.0},
+    {"id": "paint", "say": "Let the ice melt, then paint it midnight blue.", "hold": 0.8},
+    {"id": "light", "say": "Switch on a battery tea light and flip the can over it.", "hold": 0.8},
+    {"id": "reveal", "say": "Lights off. Now look at your walls.", "hold": 4.0}
+  ]
+}

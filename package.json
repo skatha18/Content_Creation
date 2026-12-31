@@ -1,0 +1,9 @@
+{
+  "name": "content-creation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Instagram connection test for the Content Creation workspace",
+  "scripts": {
+    "test:instagram": "node test-instagram.js"
+  }
+}

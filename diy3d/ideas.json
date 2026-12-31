@@ -1,0 +1,59 @@
+{
+  "niche": "DIY",
+  "ideas": [
+    {
+      "id": "can_lamp",
+      "status": "previewed",
+      "scene": "diy3d/can_lamp.py",
+      "title": "Turn a soup can into a star lamp",
+      "object": "empty soup can",
+      "result": "star lamp",
+      "claim": "Freezing water inside the can keeps the thin metal from denting while the holes are punched. A battery tea light is safer than an open flame.",
+      "beats": [
+        {"id": "hook", "say": "Don't toss that soup can. It's about to fill your room with stars.", "hold": 0.3},
+        {"id": "peel", "say": "Peel off the label.", "hold": 0.7},
+        {"id": "freeze", "say": "Fill it with water and freeze it solid, so the metal won't dent.", "hold": 0.4},
+        {"id": "punch", "say": "Now tap in dozens of tiny holes with a nail and a hammer.", "hold": 1.0},
+        {"id": "paint", "say": "Let the ice melt, then paint it midnight blue.", "hold": 0.8},
+        {"id": "light", "say": "Switch on a battery tea light and flip the can over it.", "hold": 0.8},
+        {"id": "reveal", "say": "Lights off. Now look at your walls.", "hold": 4.0}
+      ],
+      "caption": "Don't toss that soup can. Turn it into a star lamp.\n\nFreezing water inside keeps the metal from denting while you punch the holes. Use a battery tea light, and take care with sharp edges.\n\nThe starry walls are exaggerated for the animation. A real one gives a softer glow and looks best close to a wall in a dark room.\n\nWhat should we build next?\n\n#diy #upcycling #crafts #homedecor #howto"
+    },
+    {
+      "id": "bottle_planter",
+      "status": "previewed",
+      "scene": "diy3d/bottle_planter.py",
+      "title": "Turn a plastic bottle into a self-watering planter",
+      "object": "empty plastic bottle",
+      "result": "self-watering planter",
+      "claim": "A cotton wick hangs from the soil into a water reservoir. As the soil dries, the wick draws water upward.",
+      "beats": [
+        {"id": "hook", "say": "Don't throw out that bottle. It can water a plant while you are away.", "hold": 0.4},
+        {"id": "cut", "say": "Cut the bottle in half. The bottom becomes the water tank.", "hold": 0.6},
+        {"id": "wick", "say": "Push a cotton wick through the cap, so one end hangs down into the water.", "hold": 0.7},
+        {"id": "fill", "say": "Fill the bottom with water, then set the top in upside down.", "hold": 0.6},
+        {"id": "plant", "say": "Add soil, plant a small herb, and water the soil once.", "hold": 0.8},
+        {"id": "reveal", "say": "The wick keeps drawing water up as the soil dries.", "hold": 3.2}
+      ],
+      "caption": "Don't throw out that bottle. Turn it into a self-watering planter.\n\nCut the bottle in half. A cotton wick runs from the soil down into the water. As the soil dries, the wick draws water up.\n\nCut plastic carefully, and keep the water below the soil so the roots are not sitting in it.\n\nWhat should we build next?\n\n#diy #upcycling #gardening #planter #howto",
+      "thumb_offset": 2400
+    },
+    {
+      "id": "jar_sprouts",
+      "status": "queued",
+      "title": "Grow sprouts in a jar on the counter",
+      "object": "glass jar",
+      "result": "sprout jar",
+      "claim": "Seeds sprout in a jar with daily rinsing and drainage. This idea is queued and has no scene yet."
+    },
+    {
+      "id": "cardboard_stand",
+      "status": "queued",
+      "title": "Fold a cardboard phone stand",
+      "object": "cardboard",
+      "result": "phone stand",
+      "claim": "A folded cardboard stand holds a phone upright. This idea is queued and has no scene yet."
+    }
+  ]
+}

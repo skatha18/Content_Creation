@@ -1,0 +1,15 @@
+{
+  "fps": 24,
+  "title": "Turn a plastic bottle into a self-watering planter",
+  "compose": {
+    "caption_top_from": "reveal"
+  },
+  "beats": [
+    {"id": "hook", "say": "Don't throw out that bottle. It can water a plant while you are away.", "hold": 0.4},
+    {"id": "cut", "say": "Cut the bottle in half. The bottom becomes the water tank.", "hold": 0.6},
+    {"id": "wick", "say": "Push a cotton wick through the cap, so one end hangs down into the water.", "hold": 0.7},
+    {"id": "fill", "say": "Fill the bottom with water, then set the top in upside down.", "hold": 0.6},
+    {"id": "plant", "say": "Add soil, plant a small herb, and water the soil once.", "hold": 0.8},
+    {"id": "reveal", "say": "The wick keeps drawing water up as the soil dries.", "hold": 3.2}
+  ]
+}

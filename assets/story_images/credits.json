@@ -1,0 +1,107 @@
+{
+  "nintendo_hq": {
+    "file": "Nintendo 1889.jpg",
+    "license": "Public domain",
+    "artist": "Haiko Honten Co., Ltd. License",
+    "page": "https://commons.wikimedia.org/wiki/File:Nintendo_1889.jpg",
+    "path": "assets/story_images/nintendo_hq.jpg"
+  },
+  "hanafuda": {
+    "file": "Mushibana by Nintendo (early Shōwa era).jpg",
+    "license": "Public domain",
+    "artist": "Nintendo",
+    "page": "https://commons.wikimedia.org/wiki/File:Mushibana_by_Nintendo_(early_Shōwa_era).jpg",
+    "path": "assets/story_images/hanafuda.jpg"
+  },
+  "game_watch": {
+    "file": "Ball - Game&Watch - Nintendo.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "masatsu, user of flickr",
+    "page": "https://commons.wikimedia.org/wiki/File:Ball_-_Game&Watch_-_Nintendo.jpg",
+    "path": "assets/story_images/game_watch.jpg"
+  },
+  "nes": {
+    "file": "NES-Console-Set.jpg",
+    "license": "Public domain",
+    "artist": "Evan-Amos",
+    "page": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.jpg",
+    "path": "assets/story_images/nes.jpg"
+  },
+  "gameboy": {
+    "file": "Game-Boy-FL.jpg",
+    "license": "Public domain",
+    "artist": "Evan-Amos",
+    "page": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.jpg",
+    "path": "assets/story_images/gameboy.jpg"
+  },
+  "fred_smith": {
+    "file": "DHS Secretary Kristi Noem Meets with FedEx (54427415512) (cropped).jpg",
+    "license": "Public domain",
+    "artist": "DHSgov",
+    "page": "https://commons.wikimedia.org/wiki/File:DHS_Secretary_Kristi_Noem_Meets_with_FedEx_(54427415512)_(cropped).jpg",
+    "path": "assets/story_images/fred_smith.jpg"
+  },
+  "chesky": {
+    "file": "Brian Chesky.jpg",
+    "license": "CC BY 2.0",
+    "artist": "LeWEB12",
+    "page": "https://commons.wikimedia.org/wiki/File:Brian_Chesky.jpg",
+    "path": "assets/story_images/chesky.jpg"
+  },
+  "yale": {
+    "file": "Yale Harkness Tower 2.JPG",
+    "license": "Public domain",
+    "artist": "Ragesoss",
+    "page": "https://commons.wikimedia.org/wiki/File:Yale_Harkness_Tower_2.JPG",
+    "path": "assets/story_images/yale.jpg"
+  },
+  "fedex_plane": {
+    "file": "FedEx.jpg",
+    "license": "Public domain",
+    "artist": "MaxEddi",
+    "page": "https://commons.wikimedia.org/wiki/File:FedEx.jpg",
+    "path": "assets/story_images/fedex_plane.jpg"
+  },
+  "gebbia": {
+    "file": "Joe Gebbia, 2012 (cropped).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Financial Times",
+    "page": "https://commons.wikimedia.org/wiki/File:Joe_Gebbia,_2012_(cropped).jpg",
+    "path": "assets/story_images/gebbia.jpg"
+  },
+  "hastings": {
+    "file": "Re publica 2015 - Tag 1 (17195424118) (cropped).jpg",
+    "license": "CC BY 2.0",
+    "artist": "re:publica from Germany",
+    "page": "https://commons.wikimedia.org/wiki/File:Re_publica_2015_-_Tag_1_(17195424118)_(cropped).jpg",
+    "path": "assets/story_images/hastings.jpg"
+  },
+  "netflix_envelope": {
+    "file": "Netflix envelope (2655128664).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Marit &amp; Toomas Hinnosaar",
+    "page": "https://commons.wikimedia.org/wiki/File:Netflix_envelope_(2655128664).jpg",
+    "path": "assets/story_images/netflix_envelope.jpg"
+  },
+  "blockbuster": {
+    "file": "Anchorage Blockbuster video store (40131155020).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jon Konrath from Oakland, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:Anchorage_Blockbuster_video_store_(40131155020).jpg",
+    "path": "assets/story_images/blockbuster.jpg"
+  },
+  "art_fry": {
+    "file": "Fry-lightbulb-on-forehead1.jpg",
+    "license": "Public domain",
+    "artist": "Signe Dons",
+    "page": "https://commons.wikimedia.org/wiki/File:Fry-lightbulb-on-forehead1.jpg",
+    "path": "assets/story_images/art_fry.jpg"
+  },
+  "postit": {
+    "file": "Post-it with handwritten shopping list with household items.jpeg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Pittigrilli",
+    "page": "https://commons.wikimedia.org/wiki/File:Post-it_with_handwritten_shopping_list_with_household_items.jpeg",
+    "path": "assets/story_images/postit.jpg"
+  }
+}
